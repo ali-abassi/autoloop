@@ -1,0 +1,11 @@
+{
+  "name": "autoloop",
+  "version": "4.0.0",
+  "description": "Adaptive autonomous task loop - auto-detects complexity and adjusts approach",
+  "author": "Ali Abassi",
+  "commands": [
+    "./commands/autoloop.md",
+    "./commands/stop-autoloop.md",
+    "./commands/autoloop-status.md"
+  ]
+}
